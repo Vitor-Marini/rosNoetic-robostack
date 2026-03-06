@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/vitorsynkar/robostack/myFirstRobot/catkin_ws/build/cmake_install.cmake",
+		"/home/vitorsynkar/robostack/myFirstRobot/catkin_ws/build/my_robot_controller/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

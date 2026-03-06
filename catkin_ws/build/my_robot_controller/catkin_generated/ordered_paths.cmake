@@ -1,0 +1,1 @@
+set(ORDERED_PATHS "/home/vitorsynkar/robostack/myFirstRobot/.pixi/envs/default/lib")
